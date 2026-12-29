@@ -4,56 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tymon Mazurek · Projects</title>
-  <meta name="description" content="Business Owner / Shopify (ecommerce) Developer. Explore projects by Tymon Mazurek.">
+  <meta name="description" content="cro specialist / direct booking specialist. Explore projects by Tymon Mazurek.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tymon Mazurek · Projects">
-  <meta property="og:description" content="Business Owner / Shopify (ecommerce) Developer">
+  <meta property="og:description" content="cro specialist / direct booking specialist">
   <meta property="og:image" content="https://xaavee.github.io/avatar.png">
   <meta property="og:url" content="https://xaavee.github.io/">
   <link rel="canonical" href="https://xaavee.github.io/">
   <link rel="icon" href="avatar.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
+  <script src="click-map.js" defer></script>
 </head>
 <body>
-  <main class="profile-page">
-    <header class="profile">
-      <div class="identity">
-        <div class="logo">
-          <img src="avatar.png" width="30" height="30" alt="Xaavee logo">
-        </div>
-        <h1 class="display-type">Tymon Mazurek</h1>
+<main id="tm-click-map">
+  <div class="tm-content">
+    <header>
+      <div class="tm-identity">
+        <div class="tm-logo"><img src="avatar.png" alt="Xaavee"></div>
+        <h1>Tymon Mazurek</h1>
       </div>
-      <p class="bio">Business Owner / <span>Shopify (ecommerce) Developer</span></p>
+      <p>cro specialist / direct booking specialist</p>
     </header>
-
-    <nav class="projects" aria-label="Projects">
-      <ul class="project-list" role="list">
-        <li>
-          <a href="https://xaavee.github.io/testbench/">
-            <span class="display-type">Testbench</span>
-            <span class="description">A/B test planning<br> and results</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://tymon.click/">
-            <span class="display-type">tymon.click</span>
-            <span class="description">Personal<br> portfolio</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://origamilabs.pl/">
-            <span class="display-type">OrigamiLabs</span>
-            <span class="description">Direct booking<br> agency</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-
-    <footer class="profile-links">
+    <div class="tm-links">
+      <canvas hidden id="tm-density" role="img" aria-label="Illustrative click heatmap using simulated data. OrigamiLabs has the highest concentration."></canvas>
+      <nav aria-label="Projects">
+        <a href="https://origamilabs.pl/">
+          <span class="tm-name">OrigamiLabs</span>
+          <span class="tm-description">Direct booking<br>agency</span>
+        </a>
+        <a href="https://tymon.click/">
+          <span class="tm-name">tymon.click</span>
+          <span class="tm-description">Personal<br>portfolio</span>
+        </a>
+      </nav>
+      <section aria-labelledby="tm-tools-title">
+        <h2 id="tm-tools-title">Free tools</h2>
+        <a href="https://xaavee.github.io/testbench/">
+          <span class="tm-name">Testbench</span>
+          <span class="tm-description">A/B test planning<br>and results</span>
+        </a>
+      </section>
+    </div>
+    <footer>
       <a href="https://github.com/xaavee">GitHub</a>
       <a href="https://instagram.com/xvfbe">Instagram</a>
     </footer>
-  </main>
+  </div>
+  <div class="tm-map-controls" hidden>
+    <div id="tm-scale" aria-label="Click density scale">
+      <span>Fewer</span><i aria-hidden="true"></i><span>More</span>
+    </div>
+    <button type="button" aria-controls="tm-density tm-scale" aria-expanded="false">Hide click map</button>
+  </div>
+</main>
 </body>
 </html>
