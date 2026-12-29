@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://xaavee.github.io/">
   <link rel="canonical" href="https://xaavee.github.io/">
   <link rel="icon" href="avatar.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <main class="profile-page">
@@ -21,31 +21,29 @@
       <div class="logo">
         <img src="avatar.png" width="30" height="30" alt="Xaavee logo">
       </div>
-      <h1>Tymon Mazurek</h1>
-      <p class="bio">Business Owner / Shopify (ecommerce) Developer</p>
+      <h1 class="display-type">Tymon Mazurek</h1>
+      <p class="bio">Business Owner / <span class="bio-role">Shopify (ecommerce) Developer</span></p>
     </header>
 
-    <nav aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      <ul>
+    <nav class="projects" aria-label="Projects">
+      <ul class="project-list" role="list">
         <li>
-          <a href="https://xaavee.github.io/testbench/">Testbench</a>
-          <span class="description">A/B test planning and results</span>
+          <a href="https://xaavee.github.io/testbench/" aria-describedby="testbench-description"><span class="display-type">Testbench</span></a>
+          <span class="description" id="testbench-description">A/B test planning and results</span>
         </li>
         <li>
-          <a href="https://stacki.build/">Stacki</a>
-          <span class="description">Visual page builder for Shopify</span>
+          <a href="https://stacki.build/" aria-describedby="stacki-description"><span class="display-type">Stacki</span></a>
+          <span class="description" id="stacki-description">Visual page builder for Shopify</span>
         </li>
         <li>
-          <a href="https://origaminew.vercel.app/">OrigamiLabs</a>
-          <span class="description">Direct booking agency</span>
+          <a href="https://origaminew.vercel.app/" aria-describedby="origami-description"><span class="display-type">OrigamiLabs</span></a>
+          <span class="description" id="origami-description">Direct booking agency</span>
         </li>
       </ul>
     </nav>
 
     <footer class="profile-links">
       <a href="https://github.com/xaavee">GitHub</a>
-      <span aria-hidden="true">·</span>
       <a href="https://instagram.com/xvfbe">Instagram</a>
     </footer>
   </main>
